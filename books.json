@@ -35,20 +35,20 @@
         "date_added": "",
         "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1712851422l/211179973._SX50_.jpg",
         "url": "https://www.goodreads.com/book/show/211179973"
-      },
+      }
+    ],
+    "to-read": [
       {
-        "id": "32802595",
-        "review_id": "8267000406",
-        "title": "Record of a Spaceborn Few",
+        "id": "246522091",
+        "review_id": "9144839442",
+        "title": "As You Wake, Break the Shell",
         "author": "Becky Chambers",
         "rating": 0,
         "date_read": "",
         "date_added": "",
-        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1516965190l/32802595._SY75_.jpg",
-        "url": "https://www.goodreads.com/book/show/32802595"
-      }
-    ],
-    "to-read": [
+        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1776568973l/246522091._SY75_.jpg",
+        "url": "https://www.goodreads.com/book/show/246522091"
+      },
       {
         "id": "1857440",
         "review_id": "9126783129",
@@ -70,17 +70,6 @@
         "date_added": "",
         "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1665471313l/62039305._SY75_.jpg",
         "url": "https://www.goodreads.com/book/show/62039305"
-      },
-      {
-        "id": "182506390",
-        "review_id": "9121364281",
-        "title": "Someone You Can Build a Nest In",
-        "author": "John Wiswell",
-        "rating": 0,
-        "date_read": "",
-        "date_added": "",
-        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1696859120l/182506390._SY75_.jpg",
-        "url": "https://www.goodreads.com/book/show/182506390"
       },
       {
         "id": "196262577",
@@ -976,6 +965,17 @@
         "url": "https://www.goodreads.com/book/show/30558257"
       },
       {
+        "id": "32802595",
+        "review_id": "8267000406",
+        "title": "Record of a Spaceborn Few",
+        "author": "Becky Chambers",
+        "rating": 3,
+        "date_read": "",
+        "date_added": "",
+        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1516965190l/32802595._SY75_.jpg",
+        "url": "https://www.goodreads.com/book/show/32802595"
+      },
+      {
         "id": "27245980",
         "review_id": "8265689661",
         "title": "The Invoice",
@@ -1350,17 +1350,6 @@
         "url": "https://www.goodreads.com/book/show/219065671"
       },
       {
-        "id": "230846729",
-        "review_id": "8241523261",
-        "title": "Nightmare Realm Summoner",
-        "author": "Actus",
-        "rating": 2,
-        "date_read": "",
-        "date_added": "",
-        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1757929091l/230846729._SX50_.jpg",
-        "url": "https://www.goodreads.com/book/show/230846729"
-      },
-      {
         "id": "60111529",
         "review_id": "8238693786",
         "title": "The Primal Hunter",
@@ -1733,26 +1722,37 @@
         "date_added": "",
         "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1723740628l/217502561._SY75_.jpg",
         "url": "https://www.goodreads.com/book/show/217502561"
+      },
+      {
+        "id": "230846729",
+        "review_id": "8241523261",
+        "title": "Nightmare Realm Summoner",
+        "author": "Actus",
+        "rating": 2,
+        "date_read": "",
+        "date_added": "",
+        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1757929091l/230846729._SX50_.jpg",
+        "url": "https://www.goodreads.com/book/show/230846729"
       }
     ]
   },
   "shelf_updated": {
-    "currently-reading": "2026-12-01T02:18:31.312992+00:00",
-    "to-read": "2026-12-01T02:18:31.312992+00:00",
-    "read": "2026-12-01T02:18:31.312992+00:00"
+    "currently-reading": "2026-12-02T10:57:05.900126+00:00",
+    "to-read": "2026-12-02T10:57:05.900126+00:00",
+    "read": "2026-12-02T10:57:05.900126+00:00"
   },
   "sync_errors": [],
-  "last_attempt": "2026-12-01T02:18:31.312992+00:00",
+  "last_attempt": "2026-12-02T10:57:05.900126+00:00",
   "profile_snapshot": {
-    "date": "2026-12-01",
-    "updated_at": "2026-12-01T02:18:31.312992+00:00",
+    "date": "2026-12-02",
+    "updated_at": "2026-12-02T10:57:05.900126+00:00",
     "to_read": 19,
-    "currently_reading": 4,
-    "read": 134,
-    "reading_challenge_2026": 70,
+    "currently_reading": 3,
+    "read": 135,
+    "reading_challenge_2026": 71,
     "reading_goal_2026": 50,
-    "challenge_date": "2026-12-01",
-    "challenge_updated_at": "2026-12-01T02:18:31.312992+00:00"
+    "challenge_date": "2026-12-02",
+    "challenge_updated_at": "2026-12-02T10:57:05.900126+00:00"
   },
   "shelf_sources": {
     "currently-reading": "Goodreads public bookshelf widget",
