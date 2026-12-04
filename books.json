@@ -1737,22 +1737,22 @@
     ]
   },
   "shelf_updated": {
-    "currently-reading": "2026-12-03T15:06:07.973754+00:00",
-    "to-read": "2026-12-03T15:06:07.973754+00:00",
-    "read": "2026-12-03T15:06:07.973754+00:00"
+    "currently-reading": "2026-12-04T13:27:19.202476+00:00",
+    "to-read": "2026-12-04T13:27:19.202476+00:00",
+    "read": "2026-12-04T13:27:19.202476+00:00"
   },
   "sync_errors": [],
-  "last_attempt": "2026-12-03T15:06:07.973754+00:00",
+  "last_attempt": "2026-12-04T13:27:19.202476+00:00",
   "profile_snapshot": {
-    "date": "2026-12-03",
-    "updated_at": "2026-12-03T15:06:07.973754+00:00",
+    "date": "2026-12-04",
+    "updated_at": "2026-12-04T13:27:19.202476+00:00",
     "to_read": 19,
     "currently_reading": 3,
     "read": 135,
     "reading_challenge_2026": 71,
     "reading_goal_2026": 50,
-    "challenge_date": "2026-12-03",
-    "challenge_updated_at": "2026-12-03T15:06:07.973754+00:00"
+    "challenge_date": "2026-12-04",
+    "challenge_updated_at": "2026-12-04T13:27:19.202476+00:00"
   },
   "shelf_sources": {
     "currently-reading": "Goodreads public bookshelf widget",
