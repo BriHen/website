@@ -4,17 +4,6 @@
   "shelves": {
     "currently-reading": [
       {
-        "id": "90202302",
-        "review_id": "9054727482",
-        "title": "Iron Flame",
-        "author": "Rebecca Yarros",
-        "rating": 0,
-        "date_read": "",
-        "date_added": "",
-        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1706724269l/90202302._SY75_.jpg",
-        "url": "https://www.goodreads.com/book/show/90202302"
-      },
-      {
         "id": "34536488",
         "review_id": "8862429198",
         "title": "Principles: Life and Work",
@@ -38,6 +27,39 @@
       }
     ],
     "to-read": [
+      {
+        "id": "13623848",
+        "review_id": "9159157186",
+        "title": "The Song of Achilles",
+        "author": "Madeline Miller",
+        "rating": 0,
+        "date_read": "",
+        "date_added": "",
+        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1357177533l/13623848._SY75_.jpg",
+        "url": "https://www.goodreads.com/book/show/13623848"
+      },
+      {
+        "id": "260775574",
+        "review_id": "9159148896",
+        "title": "The Commander",
+        "author": "Will Wight",
+        "rating": 0,
+        "date_read": "",
+        "date_added": "",
+        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1796061020l/260775574._SY75_.jpg",
+        "url": "https://www.goodreads.com/book/show/260775574"
+      },
+      {
+        "id": "209439446",
+        "review_id": "9159137412",
+        "title": "Onyx Storm",
+        "author": "Rebecca Yarros",
+        "rating": 0,
+        "date_read": "",
+        "date_added": "",
+        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1766329694l/209439446._SY75_.jpg",
+        "url": "https://www.goodreads.com/book/show/209439446"
+      },
       {
         "id": "246522091",
         "review_id": "9144839442",
@@ -249,6 +271,17 @@
       }
     ],
     "read": [
+      {
+        "id": "90202302",
+        "review_id": "9054727482",
+        "title": "Iron Flame",
+        "author": "Rebecca Yarros",
+        "rating": 3,
+        "date_read": "",
+        "date_added": "",
+        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1706724269l/90202302._SY75_.jpg",
+        "url": "https://www.goodreads.com/book/show/90202302"
+      },
       {
         "id": "260148105",
         "review_id": "9029185221",
@@ -1339,17 +1372,6 @@
         "url": "https://www.goodreads.com/book/show/228563541"
       },
       {
-        "id": "219065671",
-        "review_id": "8241524949",
-        "title": "1% Lifesteal, Book One",
-        "author": "Robert Blaise",
-        "rating": 5,
-        "date_read": "",
-        "date_added": "",
-        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1726173570l/219065671._SY75_.jpg",
-        "url": "https://www.goodreads.com/book/show/219065671"
-      },
-      {
         "id": "60111529",
         "review_id": "8238693786",
         "title": "The Primal Hunter",
@@ -1733,26 +1755,37 @@
         "date_added": "",
         "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1757929091l/230846729._SX50_.jpg",
         "url": "https://www.goodreads.com/book/show/230846729"
+      },
+      {
+        "id": "219065671",
+        "review_id": "8241524949",
+        "title": "1% Lifesteal, Book One",
+        "author": "Robert Blaise",
+        "rating": 5,
+        "date_read": "",
+        "date_added": "",
+        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1726173570l/219065671._SY75_.jpg",
+        "url": "https://www.goodreads.com/book/show/219065671"
       }
     ]
   },
   "shelf_updated": {
-    "currently-reading": "2026-12-06T07:41:20.992593+00:00",
-    "to-read": "2026-12-06T07:41:20.992593+00:00",
-    "read": "2026-12-06T07:41:20.992593+00:00"
+    "currently-reading": "2026-12-06T20:36:55.058198+00:00",
+    "to-read": "2026-12-06T20:36:55.058198+00:00",
+    "read": "2026-12-06T20:36:55.058198+00:00"
   },
   "sync_errors": [],
-  "last_attempt": "2026-12-06T07:41:20.992593+00:00",
+  "last_attempt": "2026-12-06T20:36:55.058198+00:00",
   "profile_snapshot": {
     "date": "2026-12-06",
-    "updated_at": "2026-12-06T07:41:20.992593+00:00",
-    "to_read": 19,
-    "currently_reading": 3,
-    "read": 135,
-    "reading_challenge_2026": 71,
+    "updated_at": "2026-12-06T20:36:55.058198+00:00",
+    "to_read": 22,
+    "currently_reading": 2,
+    "read": 136,
+    "reading_challenge_2026": 72,
     "reading_goal_2026": 50,
     "challenge_date": "2026-12-06",
-    "challenge_updated_at": "2026-12-06T07:41:20.992593+00:00"
+    "challenge_updated_at": "2026-12-06T20:36:55.058198+00:00"
   },
   "shelf_sources": {
     "currently-reading": "Goodreads public bookshelf widget",
