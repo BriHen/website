@@ -39,17 +39,6 @@
         "url": "https://www.goodreads.com/book/show/13623848"
       },
       {
-        "id": "260775574",
-        "review_id": "9159148896",
-        "title": "The Commander",
-        "author": "Will Wight",
-        "rating": 0,
-        "date_read": "",
-        "date_added": "",
-        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1796061020l/260775574._SY75_.jpg",
-        "url": "https://www.goodreads.com/book/show/260775574"
-      },
-      {
         "id": "209439446",
         "review_id": "9159137412",
         "title": "Onyx Storm",
@@ -271,6 +260,17 @@
       }
     ],
     "read": [
+      {
+        "id": "260775574",
+        "review_id": "9159148896",
+        "title": "The Commander",
+        "author": "Will Wight",
+        "rating": 3,
+        "date_read": "",
+        "date_added": "",
+        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1796061020l/260775574._SY75_.jpg",
+        "url": "https://www.goodreads.com/book/show/260775574"
+      },
       {
         "id": "90202302",
         "review_id": "9054727482",
@@ -1361,17 +1361,6 @@
         "url": "https://www.goodreads.com/book/show/235374732"
       },
       {
-        "id": "228563541",
-        "review_id": "8241526932",
-        "title": "1% Lifesteal, Book Two",
-        "author": "Robert Blaise",
-        "rating": 5,
-        "date_read": "",
-        "date_added": "",
-        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1740993785l/228563541._SY75_.jpg",
-        "url": "https://www.goodreads.com/book/show/228563541"
-      },
-      {
         "id": "60111529",
         "review_id": "8238693786",
         "title": "The Primal Hunter",
@@ -1766,26 +1755,37 @@
         "date_added": "",
         "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1726173570l/219065671._SY75_.jpg",
         "url": "https://www.goodreads.com/book/show/219065671"
+      },
+      {
+        "id": "228563541",
+        "review_id": "8241526932",
+        "title": "1% Lifesteal, Book Two",
+        "author": "Robert Blaise",
+        "rating": 5,
+        "date_read": "",
+        "date_added": "",
+        "cover": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1740993785l/228563541._SY75_.jpg",
+        "url": "https://www.goodreads.com/book/show/228563541"
       }
     ]
   },
   "shelf_updated": {
-    "currently-reading": "2026-12-11T05:56:01.435714+00:00",
-    "to-read": "2026-12-11T05:56:01.435714+00:00",
-    "read": "2026-12-11T05:56:01.435714+00:00"
+    "currently-reading": "2026-12-12T05:54:34.186538+00:00",
+    "to-read": "2026-12-12T05:54:34.186538+00:00",
+    "read": "2026-12-12T05:54:34.186538+00:00"
   },
   "sync_errors": [],
-  "last_attempt": "2026-12-11T05:56:01.435714+00:00",
+  "last_attempt": "2026-12-12T05:54:34.186538+00:00",
   "profile_snapshot": {
-    "date": "2026-12-11",
-    "updated_at": "2026-12-11T05:56:01.435714+00:00",
-    "to_read": 22,
+    "date": "2026-12-12",
+    "updated_at": "2026-12-12T05:54:34.186538+00:00",
+    "to_read": 21,
     "currently_reading": 2,
-    "read": 136,
-    "reading_challenge_2026": 72,
+    "read": 137,
+    "reading_challenge_2026": 73,
     "reading_goal_2026": 50,
-    "challenge_date": "2026-12-11",
-    "challenge_updated_at": "2026-12-11T05:56:01.435714+00:00"
+    "challenge_date": "2026-12-12",
+    "challenge_updated_at": "2026-12-12T05:54:34.186538+00:00"
   },
   "shelf_sources": {
     "currently-reading": "Goodreads public bookshelf widget",
