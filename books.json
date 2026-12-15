@@ -1785,8 +1785,12 @@
     "to-read": "2026-12-14T03:48:49.612626+00:00",
     "read": "2026-12-14T03:48:49.612626+00:00"
   },
-  "sync_errors": [],
-  "last_attempt": "2026-12-14T03:48:49.612626+00:00",
+  "sync_errors": [
+    "currently-reading",
+    "to-read",
+    "read"
+  ],
+  "last_attempt": "2026-12-15T10:06:58.530217+00:00",
   "profile_snapshot": {
     "date": "2026-12-14",
     "updated_at": "2026-12-14T03:48:49.612626+00:00",
@@ -1803,5 +1807,10 @@
     "to-read": "Goodreads public bookshelf widget",
     "read": "Goodreads public bookshelf widget"
   },
-  "sync_error_details": {}
+  "sync_error_details": {
+    "profile": "Profile response does not identify the expected Goodreads user",
+    "currently-reading": "Cannot validate widget completeness without current profile totals",
+    "to-read": "Cannot validate widget completeness without current profile totals",
+    "read": "Cannot validate widget completeness without current profile totals"
+  }
 }
